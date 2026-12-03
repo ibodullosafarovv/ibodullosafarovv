@@ -1,21 +1,7 @@
-![ibodullo. — Building software with intention.](assets/header.svg)
+# Ibodullo
 
-Student, independent developer, and systems enthusiast. Interested in the intersection of computer science, software architecture, and thoughtful design.
+Independent developer building software for focus, personal knowledge, and the desktop.
 
-### 01 / Currently building
+Working with Swift, TypeScript, and modern web technologies. Interested in software architecture, local-first tools, and human-computer interaction.
 
-| Project | Description |
-| :--- | :--- |
-| **[Control](https://control.ibodullo.dev)** | A unified system for planning, focusing, and executing. |
-| **Spazio** | A native workspace for organizing life and knowledge. |
-| **Inside** | A personal publishing system centered around privacy and ownership. |
-
-### 02 / Exploring
-
-Computer science · Systems engineering · Artificial intelligence · Human-computer interaction
-
----
-
-*Less friction. More intention.*
-
-[**ibodullo.dev**](https://ibodullo.dev)
+[ibodullo.dev](https://ibodullo.dev)
