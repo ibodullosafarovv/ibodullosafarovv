@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" role="img" aria-labelledby="title">
+  <title id="title">Khan Minimal — Chrome extension</title>
+  <rect width="480" height="170" fill="#dce7d9"/>
+  <rect x="24" y="23" width="432" height="1" fill="#718777"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#183d31">
+    <text x="24" y="48" font-family="Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">02 / BROWSER</text>
+    <text x="22" y="107" font-size="47" font-weight="700" letter-spacing="-2.5">Khan Minimal</text>
+    <text x="24" y="145" font-size="13" fill="#405c4b">Chrome / Manifest V3</text>
+  </g>
+  <path d="M428 119h28v26h-28z" fill="none" stroke="#306b50" stroke-width="2"/>
+  <path d="M436 132h12" stroke="#306b50" stroke-width="2"/>
+</svg>
