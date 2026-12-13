@@ -1,32 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
-<title id="title">Ibodullo — Software for intentional work</title>
-<desc id="desc">Graphite portfolio banner with editorial typography and an abstract constellation of connected workspaces.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171d24"/><stop offset="1" stop-color="#101318"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#85c8b4" stop-opacity=".13"/><stop offset="1" stop-color="#85c8b4" stop-opacity="0"/></radialGradient>
- <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9ca8b8" opacity=".12"/></pattern>
-</defs>
-<rect x="1" y="1" width="958" height="268" rx="22" fill="url(#bg)" stroke="#354049"/>
-<rect x="2" y="2" width="956" height="266" rx="21" fill="url(#dots)"/>
-<ellipse cx="785" cy="126" rx="170" ry="126" fill="url(#glow)"/>
-<g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
- <text x="48" y="52" font-size="13" letter-spacing="2.6" font-weight="650" fill="#8ccebb">INDEPENDENT DEVELOPER / STUDENT</text>
- <text x="44" y="129" font-size="76" font-weight="720" letter-spacing="-4.2" fill="#f1f4f5">Ibodullo<tspan fill="#8ccebb">.</tspan></text>
- <text x="48" y="171" font-size="23" font-weight="450" fill="#c3cdd3">Software for intentional work.</text>
- <text x="49" y="221" font-size="13" letter-spacing="1.4" fill="#91a0ad">DESIGN · ENGINEERING · LEARNING</text>
- <g transform="translate(694 45)">
-  <path d="M25 44L99 89 175 20M99 89L163 145M99 89L28 156M25 44L28 156" fill="none" stroke="#59776f" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <rect x="6" y="25" width="38" height="38" rx="11" fill="#26332e" stroke="#5e9d8c"/>
-  <path d="M17 44h16M25 36v16" stroke="#8ccebb" stroke-width="2" stroke-linecap="round"/>
-  <rect x="150" y="0" width="50" height="40" rx="12" fill="#2a2e39" stroke="#666b91"/>
-  <path d="M162 13h26M162 20h17M162 27h22" stroke="#b6b9ea" stroke-width="2" stroke-linecap="round"/>
-  <rect x="137" y="124" width="52" height="42" rx="12" fill="#302c29" stroke="#96776b"/>
-  <path d="M149 152l9-10 7 6 12-13" fill="none" stroke="#dfa38c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="7" y="135" width="42" height="42" rx="12" fill="#252f36" stroke="#657e92"/>
-  <path d="M19 147h18v18H19zM19 153h18" fill="none" stroke="#aac7e0" stroke-width="1.7"/>
-  <circle cx="99" cy="89" r="39" fill="#17241f" stroke="#416c5b"/>
-  <circle cx="99" cy="89" r="27" fill="#243b32" stroke="#8ccebb" stroke-width="1.5"/>
-  <path d="M88 89h22M99 78v22" stroke="#cce9dd" stroke-width="3" stroke-linecap="round"/>
- </g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="212" viewBox="0 0 960 212" role="img" aria-labelledby="title">
+  <title id="title">Ibodullo — Student and software developer</title>
+  <rect width="960" height="212" fill="#eae8e1"/>
+  <rect x="30" y="28" width="900" height="1" fill="#252721"/>
+  <g fill="#252721" font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="29" y="139" font-size="108" font-weight="700" letter-spacing="-7">ibodullo<tspan fill="#9b402c">.</tspan></text>
+    <text x="34" y="181" font-size="18" font-weight="500">Student / software developer</text>
+    <text x="926" y="57" text-anchor="end" font-size="13" font-family="Menlo, Consolas, monospace">ibodullo.dev</text>
+    <text x="926" y="181" text-anchor="end" font-size="13" font-family="Menlo, Consolas, monospace">PERSONAL INDEX</text>
+  </g>
+  <rect x="30" y="196" width="900" height="1" fill="#252721"/>
 </svg>
