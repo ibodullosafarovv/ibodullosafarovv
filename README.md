@@ -1,54 +1,69 @@
 <div align="center">
 
-# Ibodullo.
+<img src="assets/profile-hero.svg" width="960" alt="Ibodullo — Independent developer and student. Software for intentional work.">
 
-**Independent developer · Student · Software engineering**
-
-I build tools for the way I want to work.
-
-[**ibodullo.dev ↗**](https://ibodullo.dev) &nbsp;·&nbsp; [Projects](#selected-work) &nbsp;·&nbsp; [GitHub](https://github.com/ibodullosafarovv)
+[**Portfolio ↗**](https://ibodullo.dev) &nbsp;·&nbsp; [Selected work](#selected-work) &nbsp;·&nbsp; [Engineering](#engineering)
 
 </div>
 
----
+## About
 
-## What I'm building
+I'm Ibodullo, a student and independent developer. I build software around the problems I encounter in my own workflow, with a particular interest in desktop interfaces, personal knowledge, and focused work.
 
-I'm interested in the intersection of software engineering, human-computer interaction, and personal knowledge management.
-
-Most of my projects start with a problem in my own workflow. I enjoy taking an idea from interface design to architecture, implementation, testing, and distribution.
+I like being involved in the whole process: from the first design decision to architecture, testing, and distribution.
 
 ## Selected work
 
-| Project | Description | Explore |
-| :--- | :--- | :--- |
-| **Control** | A local-first workspace for tasks, planning, deep work, notes, and progress. Built for macOS and Windows. | [Website](https://control.ibodullo.dev) · [Repository](https://github.com/ibodullosafarovv/Control) |
-| **Khan Minimal** | A reversible Chrome extension that turns Khan Academy into a quieter learning environment. | [Repository](https://github.com/ibodullosafarovv/khan-minimal) |
-| **Personal website** | My projects, interests, and ideas in one place on the web. | [ibodullo.dev](https://ibodullo.dev) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ibodullosafarovv/Control"><img src="https://github.com/ibodullosafarovv/Control/blob/main/assets/control-banner.svg?raw=true" width="100%" alt="Control — Focus without friction"></a>
+<h3>Control</h3>
+A local-first workspace for planning, focus sessions, tasks, notes and progress on macOS and Windows.
+<br><br>
+<code>TypeScript</code> <code>Electron</code> <code>React</code>
+<br><br>
+<a href="https://control.ibodullo.dev"><strong>Website</strong></a> · <a href="https://github.com/ibodullosafarovv/Control">Repository</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://github.com/ibodullosafarovv/khan-minimal/blob/main/assets/readme-hero.svg?raw=true" width="100%" alt="Khan Minimal — Less interface. More learning."></a>
+<h3>Khan Minimal</h3>
+A reversible browser extension that strips unnecessary interface noise from Khan Academy.
+<br><br>
+<code>TypeScript</code> <code>CSS</code> <code>Manifest V3</code>
+<br><br>
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><strong>Repository</strong></a>
+</td>
+</tr>
+</table>
 
-## My toolbox
+**[ibodullo.dev](https://ibodullo.dev)** — my personal corner of the web, where projects and ideas meet.
 
-| Area | Technologies |
+## Engineering
+
+| Area | Tools and interests |
 | :--- | :--- |
-| Desktop | Swift · SwiftUI · Electron |
-| Web & interfaces | TypeScript · React · HTML · CSS |
-| Infrastructure | Git · GitHub · Cloudflare |
-| Engineering interests | Architecture · Testing · Local-first software · Accessibility |
+| Desktop | Swift, SwiftUI, Electron |
+| Interfaces | TypeScript, React, CSS |
+| Infrastructure | Cloudflare, Git, GitHub Actions |
+| Systems | Local-first architecture, persistence, testing, release engineering |
 
-## Things I care about
+### Principles
 
-- **Interfaces with purpose.** Motion, typography, and layout should make software easier to understand and use.
-- **Local-first by design.** A useful tool should not need a server for every interaction.
-- **Reliable systems.** Testing and maintainability matter just as much as the first impression.
-- **Learning by building.** Real projects expose the problems that tutorials often leave out.
+- **Make the interface earn its space.** Design should reduce the effort required to use software.
+- **Keep the user's data close.** Prefer local-first foundations and intentional synchronization.
+- **Care about the second launch.** Reliability, maintainability and updates are part of the product.
+- **Build, use, refine.** Working on software I actually use keeps the feedback loop short.
 
-Currently exploring software architecture, native desktop development, and the role of AI in software engineering.
+## Currently exploring
+
+Software architecture, native desktop development, human-computer interaction, and the changing relationship between AI and software engineering.
 
 ---
 
 <div align="center">
 
-<sub>Always learning. Always building.</sub>
+<sub>BUILD THOUGHTFULLY. KEEP LEARNING.</sub>
 
 [**ibodullo.dev**](https://ibodullo.dev)
 
