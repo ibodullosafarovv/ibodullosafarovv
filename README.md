@@ -10,33 +10,38 @@
 
 <table>
 <tr>
-<td width="92" align="center" valign="middle">
-<a href="https://github.com/ibodullosafarovv/Control"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="64" height="64" alt="Control app icon"></a>
+<td width="33%" align="center" valign="top">
+<br>
+<a href="https://github.com/ibodullosafarovv/Control"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="88" height="88" alt="Control"></a>
+<h3>Control</h3>
+<strong>Own your attention.</strong>
+<p>Plan your days, focus deeply and block distractions.</p>
+<sub>macOS · Windows<br>React · Electron</sub>
+<br><br>
+<a href="https://control.ibodullo.dev">Website</a> · <a href="https://github.com/ibodullosafarovv/Control-Releases/releases">Download</a>
+<br><br>
 </td>
-<td valign="middle">
-<strong><a href="https://github.com/ibodullosafarovv/Control">Control</a></strong><br>
-Tasks, planning, focus sessions, blocking, notes and stats in one desktop app.
-<br><sub>TypeScript · React · Electron · macOS / Windows</sub>
-<br><a href="https://control.ibodullo.dev">Website</a> · <a href="https://github.com/ibodullosafarovv/Control-Releases/releases">Downloads</a>
+<td width="33%" align="center" valign="top">
+<br>
+<img src="./assets/spazio-icon.svg" width="88" height="88" alt="Spazio">
+<h3>Spazio</h3>
+<strong>A space for everything.</strong>
+<p>Notes, tasks, projects and knowledge in one native workspace.</p>
+<sub>macOS<br>Swift · SwiftUI</sub>
+<br><br>
+<em>In development</em>
+<br><br>
 </td>
-</tr>
-<tr>
-<td width="92" align="center" valign="middle"><img src="./assets/spazio-icon.svg" width="64" height="64" alt="Spazio app icon"></td>
-<td valign="middle">
-<strong>Spazio</strong> · <sub>In development</sub><br>
-A native workspace for notes, tasks, projects and knowledge. Connected by design.
-<br><sub>Swift · SwiftUI · macOS</sub>
-</td>
-</tr>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://raw.githubusercontent.com/ibodullosafarovv/khan-minimal/main/extension/icons/icon-128.png" width="64" height="64" alt="Khan Minimal extension icon"></a>
-</td>
-<td valign="middle">
-<strong><a href="https://github.com/ibodullosafarovv/khan-minimal">Khan Minimal</a></strong><br>
-Khan Academy, with less stuff in the way.
-<br><sub>TypeScript · CSS · Chrome extension</sub>
-<br><a href="https://github.com/ibodullosafarovv/khan-minimal#installation">Install</a>
+<td width="33%" align="center" valign="top">
+<br>
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://raw.githubusercontent.com/ibodullosafarovv/khan-minimal/main/extension/icons/icon-128.png" width="88" height="88" alt="Khan Minimal"></a>
+<h3>Khan Minimal</h3>
+<strong>Less noise. More learning.</strong>
+<p>A distraction-free experience for Khan Academy.</p>
+<sub>Chrome<br>TypeScript · CSS</sub>
+<br><br>
+<a href="https://github.com/ibodullosafarovv/khan-minimal">Source</a> · <a href="https://github.com/ibodullosafarovv/khan-minimal#installation">Install</a>
+<br><br>
 </td>
 </tr>
 </table>
