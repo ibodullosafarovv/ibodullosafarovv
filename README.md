@@ -1,10 +1,10 @@
-# ibodullo
+<div align="center">
 
-Student, developer. I make apps I'd want to use myself.
+<img src="./assets/profile-header.svg" width="840" alt="ibodullo. Software with intention.">
 
 [Website](https://ibodullo.dev) · [Repositories](https://github.com/ibodullosafarovv?tab=repositories)
 
-<br>
+</div>
 
 ## Building
 
@@ -21,6 +21,14 @@ Tasks, planning, focus sessions, blocking, notes and stats in one desktop app.
 </td>
 </tr>
 <tr>
+<td width="92" align="center" valign="middle"><strong>◫</strong></td>
+<td valign="middle">
+<strong>Spazio</strong> · <sub>In development</sub><br>
+A native workspace for notes, tasks, projects and knowledge. Connected by design.
+<br><sub>Swift · SwiftUI · macOS</sub>
+</td>
+</tr>
+<tr>
 <td width="92" align="center" valign="middle">
 <a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://raw.githubusercontent.com/ibodullosafarovv/khan-minimal/main/extension/icons/icon-128.png" width="64" height="64" alt="Khan Minimal extension icon"></a>
 </td>
@@ -33,8 +41,10 @@ Khan Academy, with less stuff in the way.
 </tr>
 </table>
 
-## Interests
+## Currently exploring
 
-Native desktop software, local-first architecture, interface design, and software engineering.
+Native desktop software, local-first architecture, interface design and reliable systems.
 
-I work mostly with **TypeScript** and **Swift**. Lately I've been learning more about testing, release engineering, and what makes a system reliable beyond the initial demo.
+**TypeScript / Swift** · Building, testing, refining.
+
+<sub>Student. Developer. Always a work in progress.</sub>
