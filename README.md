@@ -57,10 +57,15 @@
   <img src="https://raw.githubusercontent.com/ibodullosafarovv/ibodullosafarovv/output/snake.svg" alt="Animated GitHub contribution snake">
 </picture>
 
-| Repository | Stars | Forks |
-| :--- | :--- | :--- |
-| [Control](https://github.com/ibodullosafarovv/Control) | ![Stars](https://img.shields.io/github/stars/ibodullosafarovv/Control?style=flat-square&label=stars) | ![Forks](https://img.shields.io/github/forks/ibodullosafarovv/Control?style=flat-square&label=forks) |
-| [Khan Minimal](https://github.com/ibodullosafarovv/khan-minimal) | ![Stars](https://img.shields.io/github/stars/ibodullosafarovv/khan-minimal?style=flat-square&label=stars) | ![Forks](https://img.shields.io/github/forks/ibodullosafarovv/khan-minimal?style=flat-square&label=forks) |
+<div align="center">
+
+<a href="https://github.com/ibodullosafarovv/Control"><img src="https://img.shields.io/github/stars/ibodullosafarovv/Control?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Control%20%E2%98%85&amp;labelColor=24292f&amp;color=596d83" alt="Control stars"></a>
+<a href="https://github.com/ibodullosafarovv/Control/forks"><img src="https://img.shields.io/github/forks/ibodullosafarovv/Control?style=for-the-badge&amp;label=Forks&amp;labelColor=24292f&amp;color=596d83" alt="Control forks"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://img.shields.io/github/stars/ibodullosafarovv/khan-minimal?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Khan%20Minimal%20%E2%98%85&amp;labelColor=24292f&amp;color=38765b" alt="Khan Minimal stars"></a>
+<a href="https://github.com/ibodullosafarovv/khan-minimal/forks"><img src="https://img.shields.io/github/forks/ibodullosafarovv/khan-minimal?style=for-the-badge&amp;label=Forks&amp;labelColor=24292f&amp;color=38765b" alt="Khan Minimal forks"></a>
+
+</div>
 
 ## ~/interests
 
