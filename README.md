@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="840" alt="ibodullo. Software with intention.">
+<img src="./assets/profile-header.svg" width="840" alt="Terminal introduction: ibodullo, student and developer. Building Control, Spazio and Khan Minimal.">
 
 [Website](https://ibodullo.dev) · [Repositories](https://github.com/ibodullosafarovv?tab=repositories)
 
 </div>
 
-## Building
+## ~/projects
 
 <table>
 <tr>
@@ -41,7 +41,7 @@ Khan Academy, with less stuff in the way.
 </tr>
 </table>
 
-## Currently exploring
+## ~/interests
 
 Native desktop software, local-first architecture, interface design and reliable systems.
 
