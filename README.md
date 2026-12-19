@@ -18,7 +18,7 @@
 <p>Plan your days, focus deeply and block distractions.</p>
 <sub>macOS · Windows<br>React · Electron</sub>
 <br><br>
-<a href="https://control.ibodullo.dev">Website</a> · <a href="https://github.com/ibodullosafarovv/Control-Releases/releases">Download</a>
+<a href="https://control.ibodullo.dev">Website</a> · <a href="https://github.com/ibodullosafarovv/Control/releases">Download</a>
 <br><br>
 </td>
 <td width="33%" align="center" valign="top">
