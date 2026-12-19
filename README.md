@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="840" alt="Terminal introduction: ibodullo, student and developer. Building Control, Spazio and Khan Minimal.">
+<img src="./assets/terminal-hero.svg" width="840" alt="Terminal introduction: ibodullo, student and developer. Building Control, Spazio and Khan Minimal.">
 
 [Website](https://ibodullo.dev) · [Repositories](https://github.com/ibodullosafarovv?tab=repositories)
 
