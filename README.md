@@ -34,7 +34,7 @@
 </td>
 <td width="33%" align="center" valign="top">
 <br>
-<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://raw.githubusercontent.com/ibodullosafarovv/khan-minimal/main/extension/icons/icon-128.png" width="120" height="120" alt="Khan Minimal"></a>
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="120" height="120" alt="Khan Minimal"></a>
 <h2>Khan Minimal</h2>
 <strong>Less noise. More learning.</strong>
 <p>A distraction-free experience for Khan Academy.</p>
