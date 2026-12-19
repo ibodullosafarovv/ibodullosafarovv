@@ -59,11 +59,11 @@
 
 <div align="center">
 
-<a href="https://github.com/ibodullosafarovv/Control"><img src="https://img.shields.io/github/stars/ibodullosafarovv/Control?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Control%20%E2%98%85&amp;labelColor=24292f&amp;color=596d83" alt="Control stars"></a>
-<a href="https://github.com/ibodullosafarovv/Control/forks"><img src="https://img.shields.io/github/forks/ibodullosafarovv/Control?style=for-the-badge&amp;label=Forks&amp;labelColor=24292f&amp;color=596d83" alt="Control forks"></a>
+<img src="https://img.shields.io/github/stars/ibodullosafarovv/Control?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Control%20%E2%98%85&amp;labelColor=24292f&amp;color=596d83" alt="Control stars">
+<img src="https://img.shields.io/github/forks/ibodullosafarovv/Control?style=for-the-badge&amp;label=Forks&amp;labelColor=24292f&amp;color=596d83" alt="Control forks">
 &nbsp;&nbsp;
-<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="https://img.shields.io/github/stars/ibodullosafarovv/khan-minimal?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Khan%20Minimal%20%E2%98%85&amp;labelColor=24292f&amp;color=38765b" alt="Khan Minimal stars"></a>
-<a href="https://github.com/ibodullosafarovv/khan-minimal/forks"><img src="https://img.shields.io/github/forks/ibodullosafarovv/khan-minimal?style=for-the-badge&amp;label=Forks&amp;labelColor=24292f&amp;color=38765b" alt="Khan Minimal forks"></a>
+<img src="https://img.shields.io/github/stars/ibodullosafarovv/khan-minimal?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Khan%20Minimal%20%E2%98%85&amp;labelColor=24292f&amp;color=38765b" alt="Khan Minimal stars">
+<img src="https://img.shields.io/github/forks/ibodullosafarovv/khan-minimal?style=for-the-badge&amp;label=Forks&amp;labelColor=24292f&amp;color=38765b" alt="Khan Minimal forks">
 
 </div>
 
