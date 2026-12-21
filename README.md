@@ -36,8 +36,8 @@
 ## ~/activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibodullosafarovv/ibodullosafarovv/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ibodullosafarovv/ibodullosafarovv/output/snake.svg" alt="Animated GitHub contribution snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ibodullosafarovv/ibodullosafarovv/output/snake-dark.svg?v=20261221-1558">
+  <img src="https://raw.githubusercontent.com/ibodullosafarovv/ibodullosafarovv/output/snake.svg?v=20261221-1558" alt="Animated GitHub contribution snake">
 </picture>
 
 <div align="center">
