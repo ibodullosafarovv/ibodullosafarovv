@@ -8,23 +8,26 @@
 
 ## ~/projects
 
-<table width="100%">
-<tr>
-<td align="center" valign="bottom" width="16%"><a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="64" alt="Khan Minimal"></a></td>
-<td align="center" valign="bottom" width="20%"><a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="96" alt="Locus"></a></td>
-<td align="center" valign="bottom" width="28%"><a href="https://control.ibodullo.dev"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="144" alt="Control"></a></td>
-<td align="center" valign="bottom" width="20%"><a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="96" alt="Spazio"></a></td>
-<td align="center" valign="bottom" width="16%"><a href="https://github.com/ibodullosafarovv/skills"><img src="./assets/skills-icon.svg" width="64" alt="Skills"></a></td>
-<td rowspan="2" valign="middle" align="left"><strong>Design Skills</strong><br><sub>Design Director<br>Product Thinking<br>UX Psychology<br>UX Architecture<br>Visual Direction<br>Interaction Craft<br>Dashboard Design<br>Web Experience</sub><br><a href="https://github.com/ibodullosafarovv/skills#install">Install skills</a></td>
-</tr>
-<tr>
-<td align="center" valign="top"><strong><a href="https://github.com/ibodullosafarovv/khan-minimal">Khan Minimal</a></strong><br><sub>Study cleaner</sub></td>
-<td align="center" valign="top"><strong><a href="https://github.com/ibodullosafarovv/locus">Locus</a></strong><br><sub>Browser workspaces</sub></td>
-<td align="center" valign="top"><strong><a href="https://control.ibodullo.dev">Control</a></strong><br><sub>Own your attention</sub><br><sub><a href="https://github.com/ibodullosafarovv/Control/releases">Download</a></sub></td>
-<td align="center" valign="top"><strong><a href="https://spazio.ibodullo.dev">Spazio</a></strong><br><sub>Native workspace</sub></td>
-<td align="center" valign="top"><strong><a href="https://github.com/ibodullosafarovv/skills">Skills</a></strong><br><sub>AI design skills</sub></td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="76" alt="Khan Minimal" align="middle"></a>&nbsp;&nbsp;
+<a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="108" alt="Locus" align="middle"></a>&nbsp;&nbsp;
+<a href="https://control.ibodullo.dev"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="156" alt="Control" align="middle"></a>&nbsp;&nbsp;
+<a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="108" alt="Spazio" align="middle"></a>&nbsp;&nbsp;
+<a href="https://github.com/ibodullosafarovv/skills"><img src="./assets/skills-icon.svg" width="76" alt="Skills" align="middle"></a>
+
+[Khan Minimal](https://github.com/ibodullosafarovv/khan-minimal) · [Locus](https://github.com/ibodullosafarovv/locus) · [Control](https://control.ibodullo.dev) · [Spazio](https://spazio.ibodullo.dev) · [Skills](https://github.com/ibodullosafarovv/skills)
+
+**Control** · Own your attention. [Download](https://github.com/ibodullosafarovv/Control/releases)
+
+<sub>Design Skills · 8 modular skills for AI agents</sub>
+
+<sub>Product thinking · UX psychology · UX architecture · Visual direction</sub><br>
+<sub>Design direction · Interaction craft · Dashboards · Web experiences</sub>
+
+[Explore skills](https://github.com/ibodullosafarovv/skills) · [Install](https://github.com/ibodullosafarovv/skills#install)
+
+</div>
 
 ## ~/stack
 
