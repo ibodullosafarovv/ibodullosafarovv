@@ -10,7 +10,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <br>
 <a href="https://github.com/ibodullosafarovv/Control"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="120" height="120" alt="Control"></a>
 <h2>Control</h2>
@@ -21,7 +21,7 @@
 <a href="https://control.ibodullo.dev">Website</a> · <a href="https://github.com/ibodullosafarovv/Control/releases">Download</a>
 <br><br>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <br>
 <a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="120" height="120" alt="Spazio"></a>
 <h2><a href="https://spazio.ibodullo.dev">Spazio</a></h2>
@@ -32,7 +32,9 @@
 <a href="https://spazio.ibodullo.dev">Website</a> · <em>In development</em>
 <br><br>
 </td>
-<td width="33%" align="center" valign="top">
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 <br>
 <a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="120" height="120" alt="Khan Minimal"></a>
 <h2>Khan Minimal</h2>
@@ -41,6 +43,17 @@
 <sub>Chrome<br>TypeScript · CSS</sub>
 <br><br>
 <a href="https://github.com/ibodullosafarovv/khan-minimal">Source</a> · <a href="https://github.com/ibodullosafarovv/khan-minimal#installation">Install</a>
+<br><br>
+</td>
+<td width="50%" align="center" valign="top">
+<br>
+<a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="120" height="120" alt="Locus"></a>
+<h2>Locus</h2>
+<strong>Give every tab a place.</strong>
+<p>Local-first browser workspaces, native tab groups and YAML configuration.</p>
+<sub>Chrome<br>TypeScript · React · WXT</sub>
+<br><br>
+<a href="https://github.com/ibodullosafarovv/locus">Source</a> · <a href="https://github.com/ibodullosafarovv/locus#install-the-local-build">Install</a>
 <br><br>
 </td>
 </tr>
