@@ -10,11 +10,11 @@
 
 <table width="100%">
 <tr>
-<td align="center" valign="bottom" width="16%"><a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="64" alt="Khan Minimal"></a></td>
-<td align="center" valign="bottom" width="20%"><a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="96" alt="Locus"></a></td>
-<td align="center" valign="bottom" width="28%"><a href="https://control.ibodullo.dev"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="144" alt="Control"></a></td>
-<td align="center" valign="bottom" width="20%"><a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="96" alt="Spazio"></a></td>
-<td align="center" valign="bottom" width="16%"><a href="https://github.com/ibodullosafarovv/skills"><img src="./assets/skills-icon.svg" width="64" alt="Skills"></a></td>
+<td align="center" valign="bottom" width="16%"><a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="90" alt="Khan Minimal"></a></td>
+<td align="center" valign="bottom" width="20%"><a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="130" alt="Locus"></a></td>
+<td align="center" valign="bottom" width="28%"><a href="https://control.ibodullo.dev"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="190" alt="Control"></a></td>
+<td align="center" valign="bottom" width="20%"><a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="130" alt="Spazio"></a></td>
+<td align="center" valign="bottom" width="16%"><a href="https://github.com/ibodullosafarovv/skills"><img src="./assets/skills-icon.svg" width="90" alt="Skills"></a></td>
 </tr>
 <tr>
 <td align="center" valign="top"><strong><a href="https://github.com/ibodullosafarovv/khan-minimal">Khan Minimal</a></strong><br><sub>Study cleaner</sub></td>
