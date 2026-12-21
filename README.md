@@ -10,9 +10,31 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="14%" align="center" valign="middle">
 <br>
-<a href="https://github.com/ibodullosafarovv/Control"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="120" height="120" alt="Control"></a>
+<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="64" height="64" alt="Khan Minimal"></a>
+<h3>Khan Minimal</h3>
+<strong>Less noise. More learning.</strong>
+<p>A distraction-free experience for Khan Academy.</p>
+<sub>Chrome<br>TypeScript · CSS</sub>
+<br><br>
+<a href="https://github.com/ibodullosafarovv/khan-minimal">Source</a> · <a href="https://github.com/ibodullosafarovv/khan-minimal#installation">Install</a>
+<br><br>
+</td>
+<td width="21%" align="center" valign="middle">
+<br>
+<a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="96" height="96" alt="Locus"></a>
+<h3>Locus</h3>
+<strong>Give every tab a place.</strong>
+<p>Local-first browser workspaces, native tab groups and YAML configuration.</p>
+<sub>Chrome<br>TypeScript · React · WXT</sub>
+<br><br>
+<a href="https://github.com/ibodullosafarovv/locus">Source</a> · <a href="https://github.com/ibodullosafarovv/locus#install-the-local-build">Install</a>
+<br><br>
+</td>
+<td width="30%" align="center" valign="middle">
+<br>
+<a href="https://github.com/ibodullosafarovv/Control"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="144" height="144" alt="Control"></a>
 <h2>Control</h2>
 <strong>Own your attention.</strong>
 <p>Plan your days, focus deeply and block distractions.</p>
@@ -21,10 +43,10 @@
 <a href="https://control.ibodullo.dev">Website</a> · <a href="https://github.com/ibodullosafarovv/Control/releases">Download</a>
 <br><br>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="21%" align="center" valign="middle">
 <br>
-<a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="120" height="120" alt="Spazio"></a>
-<h2><a href="https://spazio.ibodullo.dev">Spazio</a></h2>
+<a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="96" height="96" alt="Spazio"></a>
+<h3><a href="https://spazio.ibodullo.dev">Spazio</a></h3>
 <strong>A space for everything.</strong>
 <p>Notes, tasks, projects and knowledge in one native workspace.</p>
 <sub>macOS<br>Swift · SwiftUI</sub>
@@ -32,28 +54,14 @@
 <a href="https://spazio.ibodullo.dev">Website</a> · <em>In development</em>
 <br><br>
 </td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+<td width="14%" align="center" valign="middle">
 <br>
-<a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="120" height="120" alt="Khan Minimal"></a>
-<h2>Khan Minimal</h2>
-<strong>Less noise. More learning.</strong>
-<p>A distraction-free experience for Khan Academy.</p>
-<sub>Chrome<br>TypeScript · CSS</sub>
+<a href="https://github.com/ibodullosafarovv/skills"><img src="./assets/skills-icon.svg" width="64" height="64" alt="Skills"></a>
+<h3>Skills</h3>
+<p>Eight design skills for AI agents.</p>
+<sub>UI/UX · Frontend</sub>
 <br><br>
-<a href="https://github.com/ibodullosafarovv/khan-minimal">Source</a> · <a href="https://github.com/ibodullosafarovv/khan-minimal#installation">Install</a>
-<br><br>
-</td>
-<td width="50%" align="center" valign="top">
-<br>
-<a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="120" height="120" alt="Locus"></a>
-<h2>Locus</h2>
-<strong>Give every tab a place.</strong>
-<p>Local-first browser workspaces, native tab groups and YAML configuration.</p>
-<sub>Chrome<br>TypeScript · React · WXT</sub>
-<br><br>
-<a href="https://github.com/ibodullosafarovv/locus">Source</a> · <a href="https://github.com/ibodullosafarovv/locus#install-the-local-build">Install</a>
+<a href="https://github.com/ibodullosafarovv/skills">Source</a> · <a href="https://github.com/ibodullosafarovv/skills#install">Install</a>
 <br><br>
 </td>
 </tr>
