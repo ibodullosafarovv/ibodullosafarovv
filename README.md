@@ -12,7 +12,7 @@
 
 <a href="https://github.com/ibodullosafarovv/khan-minimal"><img src="./assets/khan-minimal-logo.svg" width="76" alt="Khan Minimal" align="middle"></a>&nbsp;&nbsp;
 <a href="https://github.com/ibodullosafarovv/locus"><img src="https://raw.githubusercontent.com/ibodullosafarovv/locus/main/public/icon/128.png" width="108" alt="Locus" align="middle"></a>&nbsp;&nbsp;
-<a href="https://control.ibodullo.dev"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/icon.png" width="156" alt="Control" align="middle"></a>&nbsp;&nbsp;
+<a href="https://control.ibodullo.dev"><img src="https://raw.githubusercontent.com/ibodullosafarovv/Control/main/src/assets/icons/icon.png" width="156" alt="Control" align="middle"></a>&nbsp;&nbsp;
 <a href="https://spazio.ibodullo.dev"><img src="./assets/spazio-icon.svg" width="108" alt="Spazio" align="middle"></a>&nbsp;&nbsp;
 <a href="https://github.com/ibodullosafarovv/skills"><img src="./assets/skills-icon.svg" width="76" alt="Skills" align="middle"></a>
 
