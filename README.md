@@ -18,14 +18,28 @@
 
 [Khan Minimal](https://github.com/ibodullosafarovv/khan-minimal) · [Locus](https://github.com/ibodullosafarovv/locus) · [Control](https://control.ibodullo.dev) · [Spazio](https://spazio.ibodullo.dev) · [Skills](https://github.com/ibodullosafarovv/skills)
 
-**Control** · Own your attention. [Download](https://github.com/ibodullosafarovv/Control/releases)
+**Control** · Local-first deep work, tasks, planning and focus sessions. [Download](https://github.com/ibodullosafarovv/Control/releases) · [Homebrew](https://github.com/ibodullosafarovv/homebrew-tap)
 
-<sub>Design Skills · 8 modular skills for AI agents</sub>
+</div>
+
+| Project | What it does |
+| :-- | :-- |
+| [Spazio](https://spazio.ibodullo.dev) | Native macOS workspace for tasks, notes, projects and resources. |
+| [Locus](https://github.com/ibodullosafarovv/locus) | Local-first Chrome workspaces with tab groups, session restoration and YAML configuration. |
+| [Khan Minimal](https://github.com/ibodullosafarovv/khan-minimal) | A cleaner, distraction-free Khan Academy interface. |
+| [Skills](https://github.com/ibodullosafarovv/skills) | A portable collection of 57 AI-agent skills, including eight design and UX modules. |
+
+### In development
+
+- **Freshmanian** — scheduling and shareable availability for students.
+- **Supercharge** — a macOS keyboard productivity utility.
+
+<div align="center">
 
 <sub>Product thinking · UX psychology · UX architecture · Visual direction</sub><br>
 <sub>Design direction · Interaction craft · Dashboards · Web experiences</sub>
 
-[Explore skills](https://github.com/ibodullosafarovv/skills) · [Install](https://github.com/ibodullosafarovv/skills#install)
+[Explore skills](https://github.com/ibodullosafarovv/skills) · [Setup guide](https://github.com/ibodullosafarovv/skills#use-safely)
 
 </div>
 
